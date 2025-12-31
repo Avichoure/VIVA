@@ -1,0 +1,5 @@
+# VIVA Voice Assistant Dependencies
+
+pyttsx3==2.90
+SpeechRecognition==3.10.0
+
